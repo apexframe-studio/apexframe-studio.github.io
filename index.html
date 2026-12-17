@@ -149,7 +149,7 @@
       background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #fff;
     }
 
-    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
     .price-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 22px;
       padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
@@ -259,6 +259,17 @@
           <p>British presenter hook with clean macro product framing tailored for vertical Meta Ads and YouTube Shorts.</p>
         </div>
       </div>
+
+      <div class="demo-card">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" src="03_viral_explainer_short.mp4"></video>
+        </div>
+        <div class="demo-body">
+          <span class="tag">3D Cutaway · Explainers &amp; X-Ray</span>
+          <h3>3D Cutaway &amp; Faceless Authority Explainer</h3>
+          <p>Volumetric X-Ray cutaways, kinetic callouts, and studio Cartesia narration showing inside your product or engineering system.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -345,13 +356,30 @@
     const PLANS = {
       USD: [
         {
+          name: "24h Express Ad Cut",
+          desc: "Low-risk starter closer for Reels, X, Product Hunt & Meta feeds.",
+          price: "$49",
+          unit: "/ one-time",
+          featured: false,
+          badge: "Fast Start",
+          features: [
+            "1x 15s vertical or 16:9 high-impact promo cut",
+            "Human Cartesia studio voiceover + word-synced captions",
+            "Custom sound design & broadcast -14 LUFS audio mix",
+            "Delivered ready to post within 24 hours"
+          ],
+          cta: "Order Express Cut ($49)",
+          payUrl: "https://selar.com/9i2t722e71?currency=USD",
+          msg: "Hi ApexFrame Studio! I'd like the $49 24-Hour Express Ad Cut for my business."
+        },
+        {
           name: "Starter Launch Video",
-          desc: "Best for SaaS founders, indie apps & Product Hunt launches.",
+          desc: "Best for SaaS founders, 3D cutaway demos & product launches.",
           price: "$150",
           unit: "/ one-time",
           featured: false,
           features: [
-            "1x 45–60s clean UI & kinetic-type launch video",
+            "1x 45–60s clean UI / 3D cutaway explainer video",
             "Kinetic typography & custom sound design (zero robotic audio)",
             "Both 16:9 (Web/YouTube) & 9:16 (Reels/X) exports",
             "48-hour first draft + 2 revision rounds"
@@ -368,7 +396,7 @@
           featured: true,
           badge: "Most Popular",
           features: [
-            "1x 60s Flagship SaaS Demo / Commercial Video",
+            "1x 60s Flagship SaaS Demo / 3D Cutaway Film",
             "4x High-retention 9:16 Shorts / Reels / TikToks",
             "Hook scripting + custom visual assets + SFX mix",
             "YouTube / X / Product Hunt thumbnail & headline copy"
@@ -379,13 +407,13 @@
         },
         {
           name: "Monthly Content Engine",
-          desc: "Consistent short-form video ads & creative iterations each month.",
+          desc: "Done-for-you short-form video ads & channel automation.",
           price: "$800",
           unit: "/ month",
           featured: false,
           features: [
             "12x Custom vertical videos / month (Reels, Shorts, TikTok)",
-            "Custom hooks, caption pacing & platform formatting",
+            "YouTube / Meta SEO packaging, thumbnails & covers",
             "Bi-weekly creative refreshes based on campaign feedback",
             "Direct WhatsApp & email studio communication"
           ],
@@ -395,6 +423,23 @@
         }
       ],
       NGN: [
+        {
+          name: "24h Express Ad Cut",
+          desc: "Fast, low-friction 15s ad cut to test Meta & WhatsApp leads today.",
+          price: "₦35,000",
+          unit: "/ one-time",
+          featured: false,
+          badge: "Express 24h",
+          features: [
+            "1x 15s custom promo cut using your product/site visuals",
+            "Bold captions + WhatsApp lead CTA + studio sound mix",
+            "Upgrade cleanly to the monthly promo pack anytime",
+            "Delivered in 24 hours after asset confirmation"
+          ],
+          cta: "Order Express (₦35k · WhatsApp / Selar)",
+          payUrl: "https://selar.com/9i2t722e71",
+          msg: "Hi ApexFrame Studio! I want to book the ₦35,000 24-Hour Express Ad Cut."
+        },
         {
           name: "Business Promo Pack",
           desc: "Replace static flyers with clean video ads built for Meta & WhatsApp leads.",
